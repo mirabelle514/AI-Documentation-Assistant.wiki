@@ -1,4 +1,4 @@
-<html><head></head><body><h1>Local Setup (Quick Start)</h1>
+<html><head></head><body>
 <h2>Prerequisites</h2>
 <p>Install these on your machine:</p>
 <ul>
