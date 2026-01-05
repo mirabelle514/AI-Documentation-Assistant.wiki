@@ -1,5 +1,3 @@
-# Local Setup (Quick Start)
-
 ## Prereqs
 Install these on your machine:
 - **Docker Desktop** (must be running)
